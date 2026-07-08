@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+/* rCheck — Python blue + gold accent on dark navy */
+:root {
+  --rcv-bg: #0a0e14;
+  --rcv-bg-2: #0f1419;
+  --rcv-panel: #141c24;
+  --rcv-code: #0a1018;
+  --rcv-ink: #eef2f7;
+  --rcv-muted: #8b9aad;
+  --rcv-code-text: #b8d4f0;
+  --rcv-accent: #3b9edd;
+  --rcv-accent-2: #ffd343;
+  --rcv-ok: #5ee0a8;
+  --rcv-warn: #ffb86b;
+  --rcv-line: rgba(255, 255, 255, 0.08);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(
+    165deg,
+    var(--rcv-bg) 0%,
+    var(--rcv-bg-2) 55%,
+    #121a22 100%
+  );
+  color: var(--rcv-ink);
+  min-height: 100vh;
+}
+
+.doc-content h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--rcv-accent);
+}
+
+.doc-content h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--rcv-accent-2);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.doc-content p {
+  color: var(--rcv-muted);
+  line-height: 1.65;
+}
+
+.doc-content ul,
+.doc-content ol {
+  margin: 0.75rem 0;
+  padding-left: 1.25rem;
+  color: var(--rcv-muted);
+}
+
+.doc-content li {
+  margin: 0.35rem 0;
+}
+
+.doc-content a {
+  color: var(--rcv-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.doc-content a:hover {
+  color: var(--rcv-accent-2);
+}
+
+.doc-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  margin: 1rem 0;
+}
+
+.doc-content th,
+.doc-content td {
+  border-bottom: 1px solid var(--rcv-line);
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+}
+
+.doc-content th {
+  color: var(--rcv-muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.doc-content strong {
+  color: var(--rcv-ink);
+  font-weight: 600;
+}
+
+.doc-content code {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.9em;
+  color: var(--rcv-code-text);
+}
+
+.card {
+  border: 1px solid var(--rcv-line);
+  border-radius: 1rem;
+  background: var(--rcv-panel);
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.pill {
+  display: inline-block;
+  border-radius: 999px;
+  border: 1px solid var(--rcv-line);
+  padding: 0.15rem 0.65rem;
+  font-size: 0.75rem;
+  color: var(--rcv-muted);
+}
+
+.pill-ok {
+  color: var(--rcv-ok);
+  border-color: rgba(94, 224, 168, 0.25);
+  background: rgba(94, 224, 168, 0.08);
+}
+
+.pill-warn {
+  color: var(--rcv-warn);
+  border-color: rgba(255, 184, 107, 0.25);
+  background: rgba(255, 184, 107, 0.08);
+}
