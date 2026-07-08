@@ -52,3 +52,4 @@ User-facing docs live here; deep specs remain in the main `r_check` repo under `
 Deploy to Vercel (or any Next.js host). Set `SITE_URL` and GitHub env vars for production.
 # r_check
 # r_check
+# r_check_web
